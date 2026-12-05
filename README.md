@@ -15,7 +15,7 @@
 ---
 ## 📜 Echoe of Thought 
 <!-- START_SECTION:daily_motto -->
-"Coding is to programming what typing is to writing, if you learn to program by learning to code, you essentially only know how to type"
+"If you’re thinking without writing, you only think you’re thinking."
 
 <div align="right"> Leslie Lamport</div>
 <!-- END_SECTION:daily_motto -->
