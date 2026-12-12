@@ -15,10 +15,9 @@
 ---
 ## 📜 Echoe of Thought 
 <!-- START_SECTION:daily_motto -->
-"Formal mathematics is nature's way of letting you know how sloppy your mathematics is.
-"
+"譬如磨镜，垢去明存。"
 
-<div align="right"> Leslie Lamport</div>
+<div align="right"> 《四十二章经· 十三·问道宿命》</div>
 <!-- END_SECTION:daily_motto -->
 
 ---
