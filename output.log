@@ -1,0 +1,26 @@
+INFO:osmnx:Trying: Museum of Contemporary Art (Tokyo)(35.6902, 139.705), Category: museums
+ERROR:osmnx:Failed to load graph: 'overpass-api.de' responded: 502 Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## For heavy or automated use
+
+This public endpoint is intended for browser-based and human-operated tools.
+For automated or high-volume use, run a local Overpass API instance:
+
+https://github.com/b1tw153/Overpass-API/blob/main/README.md
+
+INFO:osmnx:Trying: UCLA(34.0689, -118.4452), Category: universities
+INFO:osmnx:Graph loaded: 171 nodes, 490 edges
+INFO:osmnx:Related tags: {'amenity': ['library', 'university'], 'building': True}
+INFO:osmnx:Buildings found: 1947
+INFO:osmnx:Related features found: 1955
+INFO:osmnx:Map generated successfully!
+INFO:osmnx:README content was successfully updated
+INFO:osmnx:README updated with UCLA(34.0689, -118.4452)
