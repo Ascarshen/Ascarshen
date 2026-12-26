@@ -15,9 +15,9 @@
 ---
 ## 📜 Echoe of Thought 
 <!-- START_SECTION:daily_motto -->
-""Everyone thinks their dream job will be smooth sailing. But let's face it: EVERY job has shitstorms. Thing is, in the jobs you love the shitstorm is part of the 'fun and excitement' of that dream job.”"
+"Be kind, resourceful, beautiful, friendly, have initiative, have a sense of humour, tell right from wrong, make mistakes, fall in love, enjoy strawberries and cream, make someone fall in love with it, learn from experience, use words properly, be the subject of its own thought, have as much diversity of behaviour as a man, do something really new."
 
-<div align="right"> Po Bronson</div>
+<div align="right"> Alan Turing</div>
 <!-- END_SECTION:daily_motto -->
 
 ---
